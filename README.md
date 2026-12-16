@@ -14,7 +14,12 @@ Resolves [composer/composer#5029](//github.com/composer/composer/issues/5029)
 
 ## Installation
 
-The plugin requires at least Composer v2.9.
+Requirements:
+
+* Plugin 5.1 requires at least Composer 2.11.
+* Plugin 5.0 requires at least Composer 2.9.
+* Plugin 4.0 requires at least Composer 2.3.
+* Plugin 3.0 requires at least Composer 2.3.
 
 The plugin can be installed locally or globally.
 
