@@ -11,10 +11,10 @@
     ],
     "require": {
         "php": "^7.2.5 || ^8.0",
-        "composer-plugin-api": "^2.9"
+        "composer-plugin-api": "^2.11"
     },
     "require-dev": {
-        "composer/composer": "^2.10",
+        "composer/composer": "^2.11",
         "phpstan/phpstan": "^1.12",
         "symfony/phpunit-bridge": "^7.3"
     },
