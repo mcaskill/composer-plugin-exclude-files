@@ -1,5 +1,10 @@
 # Changelog
 
+## [5.1.0] — 2026-12-16
+
+* BC: Minimum supported Composer plugin API version is now 2.11.0
+  (see [release for Composer 2.11.0](https://github.com/composer/composer/releases/tag/2.11.0))
+
 ## [5.0.0] — 2026-06-18
 
 * BC Break: Minimum supported Composer plugin API version is now 2.9.0
